@@ -1,0 +1,19 @@
+=== waterbag.cpp (primary) ===
+H in [0/128,130/128]  34320 steps  min D 0.6381353179  min slope 0.1381317084
+H in [130/128,392/128]  75176 steps  min D 0.5390454459  min slope -0.4259029639
+h=7/20 slope [0.19445751119, 0.194457511937], scaled energy [-0.0168047503484, -0.0135997311186]
+h=7/10 slope [-0.0526692516208, -0.0525352524169]
+All waterbag inequalities certified.
+=== verify_waterbag.py (double-widened strict-FP) ===
+Input SHA256 e16823ee8924156c363593636eede29f42bfaf567421c857b7ca3c6b6788b234
+H in [0/128,130/128]  34320 steps  min D 0.6381353178  min slope 0.1381317082
+H in [130/128,392/128]  75176 steps  min D 0.5390454459  min slope -0.4259029776
+h=7/20 slope [0.194457510821, 0.194457512305], scaled energy [-0.0168047503573, -0.0135997311096]
+h=7/10 slope [-0.0526692637455, -0.0525352402924]
+Slabs plus endpoints 394. Accepted steps 114028. Rejected steps 12004. Center D >= 0.999929905 (approx.)
+Rejected 12004 for positivity before changing the state.
+All widened checks passed.
+=== check_scaling.py (sympy) ===
+Checked the scaled interior force, density factor and metric
+Checked the outer mass equation, metric, force and binding factor
+Checked the number condition, leading halo binding and parameter determinant

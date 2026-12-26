@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this proof or software, please cite it as below."
+title: "Disproof of the General Fixed-Number Weak-Binding-Energy Conjecture for Radial Einstein-Vlasov Evolution (PC-90634)"
+type: software
+authors:
+  - family-names: Chen
+    given-names: Bo
+    affiliation: "University of Hong Kong"
+date-released: "2026-12-26"
+license: "CC-BY-4.0"
+keywords:
+  - "Einstein-Vlasov"
+  - "radial stability"
+  - "binding energy"
+  - "interval arithmetic"
+  - "PC-90634"
